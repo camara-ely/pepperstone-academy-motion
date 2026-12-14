@@ -1,0 +1,514 @@
+{
+ "formato": "m2-layout/1",
+ "painel": "C1a",
+ "largura": 1920,
+ "altura": 1080,
+ "unidade": "px no quadro final 1920x1080",
+ "fundo_kit": {
+  "navy": false,
+  "vidro": [
+   160,
+   79,
+   1760,
+   1001
+  ],
+  "obs": "vidro, quadrícula, moldura e transições vêm do kit do After; não importar"
+ },
+ "camadas": [
+  {
+   "tipo": "texto",
+   "nome": "título",
+   "kit": true,
+   "texto": "The key difference",
+   "x": 727.75,
+   "y": 183,
+   "ancora": "lm",
+   "fonte": "Manrope",
+   "peso": 300,
+   "tamanho": 53.5,
+   "cor": "#161E38",
+   "destaque": {
+    "inicio": 4,
+    "fim": 18,
+    "cor": "#2F6BFF",
+    "peso": 500,
+    "modo": "color"
+   },
+   "caixa": [
+    727.75,
+    147,
+    1192.25,
+    223
+   ],
+   "id": "L001",
+   "grupo": "título",
+   "z": 1,
+   "chamada": {
+    "fn": "title",
+    "args": [
+     "The ",
+     "key difference",
+     ""
+    ],
+    "kw": {
+     "y": 183,
+     "align": "c",
+     "mode": "color",
+     "x": null
+    }
+   }
+  },
+  {
+   "tipo": "imagem",
+   "objeto": "icone",
+   "arquivo": "C1a_assets/icone_01.png",
+   "x": 405,
+   "y": 365,
+   "w": 131,
+   "h": 131,
+   "id": "L002",
+   "grupo": "cash cfds",
+   "z": 2,
+   "nome": "cash cfds · imagem"
+  },
+  {
+   "tipo": "texto",
+   "nome": "cash cfds · Cash CFDs",
+   "texto": "Cash CFDs",
+   "x": 572,
+   "y": 430,
+   "ancora": "lm",
+   "fonte": "Manrope",
+   "peso": 700,
+   "tamanho": 40,
+   "cor": "#161E38",
+   "caixa": [
+    572.0,
+    415.5,
+    780.5,
+    446.0
+   ],
+   "id": "L003",
+   "grupo": "cash cfds",
+   "z": 3,
+   "chamada": {
+    "fn": "text",
+    "args": [
+     572,
+     430,
+     "Cash CFDs",
+     40,
+     [
+      22,
+      30,
+      56
+     ],
+     700,
+     "lm",
+     false
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "caminho",
+   "pontos": [
+    [
+     900,
+     421
+    ],
+    [
+     946,
+     421
+    ]
+   ],
+   "fechado": false,
+   "traco": {
+    "cor": "#96A5CD",
+    "largura": 5,
+    "opacidade": 1.0
+   },
+   "id": "L004",
+   "grupo": "cash cfds · igual",
+   "z": 4,
+   "nome": "cash cfds · igual · caminho",
+   "chamada": {
+    "fn": "line",
+    "args": [
+     [
+      [
+       900,
+       421
+      ],
+      [
+       946,
+       421
+      ]
+     ],
+     [
+      150,
+      165,
+      205
+     ],
+     5,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "caminho",
+   "pontos": [
+    [
+     900,
+     439
+    ],
+    [
+     946,
+     439
+    ]
+   ],
+   "fechado": false,
+   "traco": {
+    "cor": "#96A5CD",
+    "largura": 5,
+    "opacidade": 1.0
+   },
+   "id": "L005",
+   "grupo": "cash cfds · igual",
+   "z": 5,
+   "nome": "cash cfds · igual · caminho",
+   "chamada": {
+    "fn": "line",
+    "args": [
+     [
+      [
+       900,
+       439
+      ],
+      [
+       946,
+       439
+      ]
+     ],
+     [
+      150,
+      165,
+      205
+     ],
+     5,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "cartao",
+   "nome": "cash cfds · preço · cartão",
+   "x": 1000,
+   "y": 368,
+   "w": 520,
+   "h": 124,
+   "raio": 24,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#FFFFFF",
+    "para": "#F6F9FF"
+   },
+   "opacidade": 1.0,
+   "traco": {
+    "cor": "#CDD9F4",
+    "largura": 1.5,
+    "opacidade": 1.0
+   },
+   "sombra": {
+    "desfoque": 26,
+    "dy": 8,
+    "opacidade": 0.176,
+    "cor": "#081230"
+   },
+   "id": "L006",
+   "grupo": "cash cfds · preço",
+   "z": 6,
+   "chamada": {
+    "fn": "card",
+    "args": [
+     [
+      1000,
+      368,
+      1520,
+      492
+     ]
+    ],
+    "kw": {
+     "r": 24,
+     "navy": false,
+     "outline": null,
+     "ow": 3,
+     "a": 255,
+     "shadow": [
+      26,
+      8,
+      45
+     ]
+    }
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1000,
+   "y": 396,
+   "w": 8,
+   "h": 68,
+   "raio": 4,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#2F6BFF",
+    "para": "#163FA8"
+   },
+   "opacidade": 1.0,
+   "id": "L007",
+   "grupo": "cash cfds · preço",
+   "z": 7,
+   "nome": "cash cfds · preço · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1000,
+      396,
+      1008,
+      464
+     ],
+     [
+      47,
+      107,
+      255
+     ],
+     [
+      22,
+      63,
+      168
+     ],
+     4,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "texto",
+   "nome": "cash cfds · preço · Current market price",
+   "texto": "Current market price",
+   "x": 1264,
+   "y": 430,
+   "ancora": "mm",
+   "fonte": "Manrope",
+   "peso": 600,
+   "tamanho": 30,
+   "cor": "#161E38",
+   "caixa": [
+    1115.0,
+    419.5,
+    1413.0,
+    448.5
+   ],
+   "id": "L008",
+   "grupo": "cash cfds · preço",
+   "z": 8,
+   "chamada": {
+    "fn": "text",
+    "args": [
+     1264,
+     430,
+     "Current market price",
+     30,
+     [
+      22,
+      30,
+      56
+     ],
+     600,
+     "mm",
+     false
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "imagem",
+   "objeto": "icone",
+   "arquivo": "C1a_assets/icone_02.png",
+   "x": 405,
+   "y": 595,
+   "w": 131,
+   "h": 131,
+   "id": "L009",
+   "grupo": "forward cfds",
+   "z": 9,
+   "nome": "forward cfds · imagem"
+  },
+  {
+   "tipo": "texto",
+   "nome": "forward cfds · Forward CFDs",
+   "texto": "Forward CFDs",
+   "x": 572,
+   "y": 660,
+   "ancora": "lm",
+   "fonte": "Manrope",
+   "peso": 700,
+   "tamanho": 40,
+   "cor": "#161E38",
+   "caixa": [
+    572.0,
+    645.5,
+    839.0,
+    676.0
+   ],
+   "id": "L010",
+   "grupo": "forward cfds",
+   "z": 10,
+   "chamada": {
+    "fn": "text",
+    "args": [
+     572,
+     660,
+     "Forward CFDs",
+     40,
+     [
+      22,
+      30,
+      56
+     ],
+     700,
+     "lm",
+     false
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "cartao",
+   "nome": "forward cfds · vaga · contorno",
+   "x": 1000,
+   "y": 598,
+   "w": 520,
+   "h": 124,
+   "raio": 24,
+   "preenchimento": null,
+   "traco": {
+    "cor": "#C4CEE8",
+    "largura": 3,
+    "opacidade": 1.0
+   },
+   "id": "L011",
+   "grupo": "forward cfds · vaga",
+   "z": 11,
+   "chamada": {
+    "fn": "contorno",
+    "args": [
+     [
+      1000,
+      598,
+      1520,
+      722
+     ],
+     24,
+     [
+      196,
+      206,
+      232
+     ],
+     3,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "texto",
+   "nome": "forward cfds · vaga · ?",
+   "texto": "?",
+   "x": 1260,
+   "y": 660,
+   "ancora": "mm",
+   "fonte": "Manrope",
+   "peso": 700,
+   "tamanho": 40,
+   "cor": "#96A5CD",
+   "caixa": [
+    1249.0,
+    645.5,
+    1271.0,
+    675.5
+   ],
+   "id": "L012",
+   "grupo": "forward cfds · vaga",
+   "z": 12,
+   "chamada": {
+    "fn": "text",
+    "args": [
+     1260,
+     660,
+     "?",
+     40,
+     [
+      150,
+      165,
+      205
+     ],
+     700,
+     "mm",
+     false
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "caminho",
+   "pontos": [
+    [
+     400,
+     545
+    ],
+    [
+     1520,
+     545
+    ]
+   ],
+   "fechado": false,
+   "traco": {
+    "cor": "#D8E0F3",
+    "largura": 2,
+    "opacidade": 1.0
+   },
+   "id": "L013",
+   "grupo": "divisão",
+   "z": 13,
+   "nome": "divisão · caminho",
+   "chamada": {
+    "fn": "line",
+    "args": [
+     [
+      [
+       400,
+       545
+      ],
+      [
+       1520,
+       545
+      ]
+     ],
+     [
+      216,
+      224,
+      243
+     ],
+     2,
+     255
+    ],
+    "kw": {}
+   }
+  }
+ ]
+}

@@ -1,0 +1,471 @@
+{
+ "formato": "m2-layout/1",
+ "painel": "D5b",
+ "largura": 1920,
+ "altura": 1080,
+ "unidade": "px no quadro final 1920x1080",
+ "fundo_kit": {
+  "navy": false,
+  "vidro": [
+   160,
+   79,
+   1760,
+   1001
+  ],
+  "obs": "vidro, quadrícula, moldura e transições vêm do kit do After; não importar"
+ },
+ "camadas": [
+  {
+   "tipo": "texto",
+   "nome": "título",
+   "kit": true,
+   "texto": "They handle costs in different ways",
+   "x": 526.0,
+   "y": 183,
+   "ancora": "lm",
+   "fonte": "Manrope",
+   "peso": 300,
+   "tamanho": 53.5,
+   "cor": "#161E38",
+   "destaque": {
+    "inicio": 21,
+    "fim": 35,
+    "cor": "#2F6BFF",
+    "peso": 500,
+    "modo": "color"
+   },
+   "caixa": [
+    526.0,
+    147,
+    1394.0,
+    223
+   ],
+   "id": "L001",
+   "grupo": "título",
+   "z": 1,
+   "chamada": {
+    "fn": "title",
+    "args": [
+     "They handle costs in ",
+     "different ways",
+     ""
+    ],
+    "kw": {
+     "y": 183,
+     "align": "c",
+     "mode": "color",
+     "x": null
+    }
+   }
+  },
+  {
+   "tipo": "cartao",
+   "nome": "cash cfd · cartão",
+   "x": 460,
+   "y": 330,
+   "w": 460,
+   "h": 450,
+   "raio": 28,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#FFFFFF",
+    "para": "#F6F9FF"
+   },
+   "opacidade": 1.0,
+   "traco": {
+    "cor": "#CDD9F4",
+    "largura": 1.5,
+    "opacidade": 1.0
+   },
+   "sombra": {
+    "desfoque": 28,
+    "dy": 10,
+    "opacidade": 0.216,
+    "cor": "#081230"
+   },
+   "id": "L002",
+   "grupo": "cash cfd",
+   "z": 2,
+   "chamada": {
+    "fn": "card",
+    "args": [
+     [
+      460,
+      330,
+      920,
+      780
+     ]
+    ],
+    "kw": {
+     "r": 28,
+     "navy": false,
+     "outline": null,
+     "ow": 3,
+     "a": 255,
+     "shadow": [
+      28,
+      10,
+      55
+     ]
+    }
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 656,
+   "y": 372,
+   "w": 68,
+   "h": 8,
+   "raio": 4,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#2F6BFF",
+    "para": "#163FA8"
+   },
+   "opacidade": 1.0,
+   "id": "L003",
+   "grupo": "cash cfd · marca",
+   "z": 3,
+   "nome": "cash cfd · marca · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      656,
+      372,
+      724,
+      380
+     ],
+     [
+      47,
+      107,
+      255
+     ],
+     [
+      22,
+      63,
+      168
+     ],
+     4,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "texto",
+   "nome": "cash cfd · Cash CFD",
+   "texto": "Cash CFD",
+   "x": 690,
+   "y": 430,
+   "ancora": "mm",
+   "fonte": "Manrope",
+   "peso": 700,
+   "tamanho": 40,
+   "cor": "#161E38",
+   "caixa": [
+    596.5,
+    415.5,
+    783.0,
+    446.0
+   ],
+   "id": "L004",
+   "grupo": "cash cfd",
+   "z": 4,
+   "chamada": {
+    "fn": "text",
+    "args": [
+     690,
+     430,
+     "Cash CFD",
+     40,
+     [
+      22,
+      30,
+      56
+     ],
+     700,
+     "mm",
+     false
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "imagem",
+   "objeto": "cifrao",
+   "arquivo": "D5b_assets/cifrao_01.png",
+   "x": 536,
+   "y": 528,
+   "w": 91,
+   "h": 85,
+   "id": "L005",
+   "grupo": "custo 1",
+   "z": 5,
+   "nome": "custo 1 · imagem"
+  },
+  {
+   "tipo": "imagem",
+   "objeto": "cifrao",
+   "arquivo": "D5b_assets/cifrao_02.png",
+   "x": 648,
+   "y": 528,
+   "w": 91,
+   "h": 85,
+   "id": "L006",
+   "grupo": "custo 2",
+   "z": 6,
+   "nome": "custo 2 · imagem"
+  },
+  {
+   "tipo": "imagem",
+   "objeto": "cifrao",
+   "arquivo": "D5b_assets/cifrao_03.png",
+   "x": 760,
+   "y": 528,
+   "w": 91,
+   "h": 85,
+   "id": "L007",
+   "grupo": "custo 3",
+   "z": 7,
+   "nome": "custo 3 · imagem"
+  },
+  {
+   "tipo": "texto",
+   "nome": "legenda cash · Daily funding",
+   "texto": "Daily funding",
+   "x": 690,
+   "y": 712,
+   "ancora": "mm",
+   "fonte": "Manrope",
+   "peso": 600,
+   "tamanho": 30,
+   "cor": "#54607E",
+   "caixa": [
+    596.5,
+    701.5,
+    783.0,
+    731.0
+   ],
+   "id": "L008",
+   "grupo": "legenda cash",
+   "z": 8,
+   "chamada": {
+    "fn": "text",
+    "args": [
+     690,
+     712,
+     "Daily funding",
+     30,
+     [
+      84,
+      96,
+      126
+     ],
+     600,
+     "mm",
+     false
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "cartao",
+   "nome": "forward cfd · cartão",
+   "x": 1000,
+   "y": 330,
+   "w": 460,
+   "h": 450,
+   "raio": 28,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#FFFFFF",
+    "para": "#F6F9FF"
+   },
+   "opacidade": 1.0,
+   "traco": {
+    "cor": "#CDD9F4",
+    "largura": 1.5,
+    "opacidade": 1.0
+   },
+   "sombra": {
+    "desfoque": 28,
+    "dy": 10,
+    "opacidade": 0.216,
+    "cor": "#081230"
+   },
+   "id": "L009",
+   "grupo": "forward cfd",
+   "z": 9,
+   "chamada": {
+    "fn": "card",
+    "args": [
+     [
+      1000,
+      330,
+      1460,
+      780
+     ]
+    ],
+    "kw": {
+     "r": 28,
+     "navy": false,
+     "outline": null,
+     "ow": 3,
+     "a": 255,
+     "shadow": [
+      28,
+      10,
+      55
+     ]
+    }
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1196,
+   "y": 372,
+   "w": 68,
+   "h": 8,
+   "raio": 4,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#7C5CE8",
+    "para": "#5438B6"
+   },
+   "opacidade": 1.0,
+   "id": "L010",
+   "grupo": "forward cfd · marca",
+   "z": 10,
+   "nome": "forward cfd · marca · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1196,
+      372,
+      1264,
+      380
+     ],
+     [
+      124,
+      92,
+      232
+     ],
+     [
+      84,
+      56,
+      182
+     ],
+     4,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "texto",
+   "nome": "forward cfd · Forward CFD",
+   "texto": "Forward CFD",
+   "x": 1230,
+   "y": 430,
+   "ancora": "mm",
+   "fonte": "Manrope",
+   "peso": 700,
+   "tamanho": 40,
+   "cor": "#161E38",
+   "caixa": [
+    1107.5,
+    415.5,
+    1352.5,
+    446.0
+   ],
+   "id": "L011",
+   "grupo": "forward cfd",
+   "z": 11,
+   "chamada": {
+    "fn": "text",
+    "args": [
+     1230,
+     430,
+     "Forward CFD",
+     40,
+     [
+      22,
+      30,
+      56
+     ],
+     700,
+     "mm",
+     false
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "imagem",
+   "objeto": "etiqueta",
+   "arquivo": "D5b_assets/etiqueta_04.png",
+   "x": 1099,
+   "y": 467,
+   "w": 322,
+   "h": 252,
+   "id": "L012",
+   "grupo": "forward · preço",
+   "z": 12,
+   "nome": "forward · preço · imagem"
+  },
+  {
+   "tipo": "imagem",
+   "objeto": "cifrao",
+   "arquivo": "D5b_assets/cifrao_05.png",
+   "x": 1254,
+   "y": 535,
+   "w": 87,
+   "h": 81,
+   "id": "L013",
+   "grupo": "forward · preço",
+   "z": 13,
+   "nome": "forward · preço · imagem"
+  },
+  {
+   "tipo": "texto",
+   "nome": "legenda forward · In the price",
+   "texto": "In the price",
+   "x": 1230,
+   "y": 712,
+   "ancora": "mm",
+   "fonte": "Manrope",
+   "peso": 600,
+   "tamanho": 30,
+   "cor": "#54607E",
+   "caixa": [
+    1150.0,
+    702.0,
+    1309.5,
+    730.5
+   ],
+   "id": "L014",
+   "grupo": "legenda forward",
+   "z": 14,
+   "chamada": {
+    "fn": "text",
+    "args": [
+     1230,
+     712,
+     "In the price",
+     30,
+     [
+      84,
+      96,
+      126
+     ],
+     600,
+     "mm",
+     false
+    ],
+    "kw": {}
+   }
+  }
+ ]
+}

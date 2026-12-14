@@ -1,0 +1,269 @@
+{
+ "formato": "m2-layout/1",
+ "painel": "C5a",
+ "largura": 1920,
+ "altura": 1080,
+ "unidade": "px no quadro final 1920x1080",
+ "fundo_kit": {
+  "navy": false,
+  "vidro": [
+   160,
+   79,
+   1760,
+   1001
+  ],
+  "obs": "vidro, quadrícula, moldura e transições vêm do kit do After; não importar"
+ },
+ "camadas": [
+  {
+   "tipo": "texto",
+   "nome": "título",
+   "kit": true,
+   "texto": "The cost of holding the position",
+   "x": 576.5,
+   "y": 183,
+   "ancora": "lm",
+   "fonte": "Manrope",
+   "peso": 300,
+   "tamanho": 53.5,
+   "cor": "#161E38",
+   "destaque": {
+    "inicio": 4,
+    "fim": 8,
+    "cor": "#2F6BFF",
+    "peso": 500,
+    "modo": "color"
+   },
+   "caixa": [
+    576.5,
+    147,
+    1343.5,
+    223
+   ],
+   "id": "L001",
+   "grupo": "título",
+   "z": 1,
+   "chamada": {
+    "fn": "title",
+    "args": [
+     "The ",
+     "cost",
+     " of holding the position"
+    ],
+    "kw": {
+     "y": 183,
+     "align": "c",
+     "mode": "color",
+     "x": null
+    }
+   }
+  },
+  {
+   "tipo": "imagem",
+   "objeto": "etiqueta",
+   "arquivo": "C5a_assets/etiqueta_01.png",
+   "x": 799,
+   "y": 377,
+   "w": 842,
+   "h": 422,
+   "id": "L002",
+   "grupo": "preço forward",
+   "z": 2,
+   "nome": "preço forward · imagem"
+  },
+  {
+   "tipo": "texto",
+   "nome": "preço forward · Forward price",
+   "texto": "Forward price",
+   "x": 1113,
+   "y": 570,
+   "ancora": "lm",
+   "fonte": "Manrope",
+   "peso": 700,
+   "tamanho": 40,
+   "cor": "#FFFFFF",
+   "caixa": [
+    1113.0,
+    555.5,
+    1379.0,
+    595.0
+   ],
+   "id": "L003",
+   "grupo": "preço forward",
+   "z": 3,
+   "chamada": {
+    "fn": "text",
+    "args": [
+     1113,
+     570,
+     "Forward price",
+     40,
+     [
+      255,
+      255,
+      255
+     ],
+     700,
+     "lm",
+     false
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "imagem",
+   "objeto": "cifrao",
+   "arquivo": "C5a_assets/cifrao_02.png",
+   "x": 354,
+   "y": 454,
+   "w": 187,
+   "h": 173,
+   "id": "L004",
+   "grupo": "custo",
+   "z": 4,
+   "nome": "custo · imagem"
+  },
+  {
+   "tipo": "texto",
+   "nome": "custo · Cost of holding",
+   "texto": "Cost of holding",
+   "x": 440,
+   "y": 690,
+   "ancora": "mm",
+   "fonte": "Manrope",
+   "peso": 600,
+   "tamanho": 30,
+   "cor": "#54607E",
+   "caixa": [
+    331.5,
+    679.5,
+    548.5,
+    709.0
+   ],
+   "id": "L005",
+   "grupo": "custo",
+   "z": 5,
+   "chamada": {
+    "fn": "text",
+    "args": [
+     440,
+     690,
+     "Cost of holding",
+     30,
+     [
+      84,
+      96,
+      126
+     ],
+     600,
+     "mm",
+     false
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "caminho",
+   "pontos": [
+    [
+     556,
+     570
+    ],
+    [
+     770,
+     570
+    ]
+   ],
+   "fechado": false,
+   "traco": {
+    "cor": "#D6A032",
+    "largura": 4,
+    "opacidade": 0.863,
+    "tracejado": [
+     14,
+     14
+    ]
+   },
+   "id": "L006",
+   "grupo": "custo",
+   "z": 6,
+   "nome": "custo · caminho",
+   "chamada": {
+    "fn": "dash",
+    "args": [
+     [
+      556,
+      570
+     ],
+     [
+      770,
+      570
+     ],
+     [
+      214,
+      160,
+      50
+     ],
+     4,
+     14,
+     220
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "caminho",
+   "pontos": [
+    [
+     766.0,
+     557.2
+    ],
+    [
+     782.0,
+     570.0
+    ],
+    [
+     766.0,
+     582.8
+    ]
+   ],
+   "fechado": false,
+   "traco": {
+    "cor": "#D6A032",
+    "largura": 5,
+    "opacidade": 1.0
+   },
+   "id": "L007",
+   "grupo": "custo",
+   "z": 7,
+   "nome": "custo · caminho",
+   "chamada": {
+    "fn": "line",
+    "args": [
+     [
+      [
+       766.0,
+       557.2
+      ],
+      [
+       782.0,
+       570.0
+      ],
+      [
+       766.0,
+       582.8
+      ]
+     ],
+     [
+      214,
+      160,
+      50
+     ],
+     5,
+     255
+    ],
+    "kw": {}
+   }
+  }
+ ]
+}

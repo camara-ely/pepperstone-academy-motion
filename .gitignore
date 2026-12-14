@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+pipeline/_run/
+pipeline/models/
+panels/_out/
+**/build/
+**/project/
+**/renders/
+*Auto-Save*

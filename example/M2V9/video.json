@@ -1,0 +1,229 @@
+{
+ "video": "M2V9",
+ "version": "r1",
+ "vo": "vo.wav",
+ "words": "words.json",
+ "screens": "panels",
+ "build_dir": "build",
+ "project_dir": "project",
+ "duration": 142.7083,
+ "end_card": 135.4167,
+ "up_next": [
+  "CFD trading mistakes",
+  "and how to avoid them"
+ ],
+ "title": {
+  "module": "Module 2",
+  "lines": [
+   "Cash vs forward",
+   "contracts"
+  ]
+ },
+ "tablet_trigger": {
+  "in": 15.6
+ },
+ "brolls": [
+  {
+   "name": "opening",
+   "file": "stills/1_opening.jpg",
+   "in": 0,
+   "out": 5.6,
+   "transition": "cut",
+   "push": 5
+  },
+  {
+   "name": "detail",
+   "file": "stills/2_detail.jpg",
+   "in": 5.6,
+   "out": 10.7,
+   "transition": "cut",
+   "push": 5
+  },
+  {
+   "name": "raises_wrist",
+   "file": "stills/3_raises_wrist.jpg",
+   "in": 10.7,
+   "out": 15.6,
+   "transition": "cut",
+   "push": 5
+  },
+  {
+   "name": "other_bank",
+   "file": "stills/4_other_bank.jpg",
+   "in": 45.25,
+   "out": 49.25,
+   "transition": "glass"
+  },
+  {
+   "name": "closing",
+   "file": "stills/5_closing.jpg",
+   "in": 130.0,
+   "out": 135.4167,
+   "transition": "glass",
+   "push": 5
+  }
+ ],
+ "panels": [
+  {
+   "name": "P01",
+   "in": 18.9,
+   "out": 45.0,
+   "screens": [
+    "A1",
+    ["A2", 21.0417],
+    ["B1a", 23.3333],
+    ["B1b", 26.5417],
+    ["B2a", 28.5],
+    ["B2b", 30.0833],
+    ["B3", 32.5417],
+    ["B4a", 34.7917],
+    ["B4b", 36.5417],
+    ["B5a", 40.4583],
+    ["B5b", 41.9583]
+   ]
+  },
+  {
+   "name": "P02",
+   "in": 49.25,
+   "out": 129.75,
+   "broll_behind": "other_bank",
+   "screens": [
+    "C1a",
+    ["C1b", 51.5],
+    ["C2a", 54.2083],
+    ["C2b", 58.0833],
+    ["C3a", 59.8333],
+    ["C3b", 62.8333],
+    ["C4a", 64.3333],
+    ["C4b", 65.9583],
+    ["C5a", 68.0],
+    ["C5b", 70.4167],
+    ["C6a", 72.3333],
+    ["C6b", 75.25],
+    ["C7a", 77.9167],
+    ["C7b", 81.7083],
+    ["C7c", 82.7917],
+    ["D1a", 84.2083],
+    ["D1b", 87.0],
+    ["D2a", 89.75],
+    ["D2b", 92.5417],
+    ["D3a", 94.2917],
+    ["D3b", 96.9583],
+    ["D4a", 98.5833],
+    ["D4b", 100.5],
+    ["D5a", 103.0],
+    ["D5b", 105.0],
+    ["E1a", 107.5417],
+    ["E1b", 108.6667],
+    ["E1c", 109.2917],
+    ["E2a", 111.75],
+    ["E2b", 114.0417],
+    ["F1a", 117.2083],
+    ["F1b", 118.9167],
+    ["F2", 122.9583],
+    ["F3", 125.9583]
+   ],
+   "pulses": [
+    {
+     "group": "cash cfd · i",
+     "t": 112.9
+    }
+   ]
+  }
+ ],
+ "triggers": {
+  "B1b": {
+   "agora · chip Right now": 27.4
+  },
+  "B3": {
+   "fechamento 1": 33.0
+  },
+  "B4a": {
+   "custo 1": 35.1,
+   "funding": 35.5
+  },
+  "B4b": {
+   "um dia ao outro": 38.9
+  },
+  "B5a": {
+   "fechamento 2": 41.0,
+   "fechamento 3": 41.15,
+   "custo 2": 41.1,
+   "custo 3": 41.45
+  },
+  "B5b": {
+   "fechamento 4": 42.1,
+   "fechamento 5": 42.3,
+   "custo 4": 42.22,
+   "custo 5": 42.7
+  },
+  "C2a": {
+   "market price": 57.1
+  },
+  "C4b": {
+   "sem funding": 66.3,
+   "legenda": 66.5
+  },
+  "C7b": {
+   "higher · chip Higher": 82.3
+  },
+  "C7c": {
+   "lower · chip Lower": 83.3
+  },
+  "F1b": {
+   "mercado": 119.5,
+   "cash cfd": 119.5,
+   "forward cfd": 119.75,
+   "cash cfd · chip · chip Cash CFD": 120.15,
+   "forward cfd · chip · chip Forward CFD": 120.4
+  },
+  "F3": {
+   "legenda forward": 128.2
+  },
+  "C4a": {
+   "lua": 64.75
+  },
+  "D3a": {
+   "forward cfd": 94.85,
+   "forward cfd · sell": 95.0,
+   "forward cfd · buy": 95.1,
+   "forward cfd · spread": 95.3
+  },
+  "D5a": {
+   "cash cfd · preço": 103.4,
+   "forward cfd · preço": 103.5,
+   "cash cfd · marca": 103.4,
+   "forward cfd · marca": 103.45
+  },
+  "E2b": {
+   "detalhes": 114.75,
+   "detalhe expiry dates": 115.0,
+   "detalhe pricing": 115.15,
+   "detalhe availability": 115.3
+  },
+  "C3b": {
+   "expiry": 63.35,
+   "expiry · chip Expiry date": 63.75
+  },
+  "E1a": {
+   "expiry dates": 107.65
+  },
+  "E1b": {
+   "pricing": 108.72
+  },
+  "D2a": {
+   "cash cfd": 90.2
+  },
+  "C6a": {
+   "rollover": 73.8
+  },
+  "D4a": {
+   "tempo": 98.98,
+   "cursor": 99.15,
+   "legenda": 99.25
+  },
+  "D1b": {
+   "cash cfd · spread": 87.42
+  }
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "formato": "m2-layout/1",
+ "painel": "F1a",
+ "largura": 1920,
+ "altura": 1080,
+ "unidade": "px no quadro final 1920x1080",
+ "fundo_kit": {
+  "navy": true,
+  "vidro": [
+   160,
+   79,
+   1760,
+   1001
+  ],
+  "obs": "vidro, quadrícula, moldura e transições vêm do kit do After; não importar"
+ },
+ "camadas": [
+  {
+   "tipo": "texto",
+   "nome": "título",
+   "kit": true,
+   "texto": "The key takeaway",
+   "x": 740.75,
+   "y": 183,
+   "ancora": "lm",
+   "fonte": "Manrope",
+   "peso": 300,
+   "tamanho": 53.5,
+   "cor": "#F4F7FF",
+   "destaque": {
+    "inicio": 8,
+    "fim": 16,
+    "cor": "#6EA0FF",
+    "peso": 500,
+    "modo": "color"
+   },
+   "caixa": [
+    740.75,
+    147,
+    1179.25,
+    223
+   ],
+   "id": "L001",
+   "grupo": "título",
+   "z": 1,
+   "chamada": {
+    "fn": "title",
+    "args": [
+     "The key ",
+     "takeaway",
+     ""
+    ],
+    "kw": {
+     "y": 183,
+     "align": "c",
+     "mode": "color",
+     "x": null
+    }
+   }
+  },
+  {
+   "tipo": "cartao",
+   "nome": "mercado · cartão",
+   "x": 760.0,
+   "y": 350.0,
+   "w": 400.0,
+   "h": 400.0,
+   "raio": 116.6,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#FFFFFF",
+    "para": "#F6F9FF"
+   },
+   "opacidade": 1.0,
+   "traco": {
+    "cor": "#CDD9F4",
+    "largura": 1.5,
+    "opacidade": 1.0
+   },
+   "sombra": {
+    "desfoque": 34,
+    "dy": 10,
+    "opacidade": 0.471,
+    "cor": "#081230"
+   },
+   "id": "L002",
+   "grupo": "mercado",
+   "z": 2,
+   "chamada": {
+    "fn": "card",
+    "args": [
+     [
+      760.0,
+      350.0,
+      1160.0,
+      750.0
+     ]
+    ],
+    "kw": {
+     "r": 116.6,
+     "navy": false,
+     "outline": null,
+     "ow": 3,
+     "a": 255,
+     "shadow": [
+      34,
+      10,
+      120
+     ]
+    }
+   }
+  },
+  {
+   "tipo": "imagem",
+   "objeto": "icone",
+   "arquivo": "F1a_assets/icone_01.png",
+   "x": 811,
+   "y": 401,
+   "w": 299,
+   "h": 299,
+   "id": "L003",
+   "grupo": "mercado",
+   "z": 3,
+   "nome": "mercado · imagem"
+  },
+  {
+   "tipo": "texto",
+   "nome": "mercado · Same market",
+   "texto": "Same market",
+   "x": 960,
+   "y": 820,
+   "ancora": "mm",
+   "fonte": "Manrope",
+   "peso": 700,
+   "tamanho": 40,
+   "cor": "#F4F7FF",
+   "caixa": [
+    831.5,
+    805.5,
+    1088.5,
+    836.0
+   ],
+   "id": "L004",
+   "grupo": "mercado",
+   "z": 4,
+   "chamada": {
+    "fn": "text",
+    "args": [
+     960,
+     820,
+     "Same market",
+     40,
+     [
+      244,
+      247,
+      255
+     ],
+     700,
+     "mm",
+     false
+    ],
+    "kw": {}
+   }
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+#include "lib.jsx"
+(function () { try { var A = RV.args(); if (!app.project.file || app.project.file.name.indexOf(A.projeto) != 0) throw "projeto aberto não é " + A.projeto; var M = RV.item("MONTAGEM", "comp"), rq = app.project.renderQueue; for (var i = rq.numItems; i >= 1; i--) try { rq.item(i).remove(); } catch (x) {}
+  var f = new File(A.render); if (f.exists) f.remove(); var a = rq.items.add(M); a.setSetting("Resolution", "Full"); a.timeSpanStart = A.de || 0; a.timeSpanDuration = (A.ate || M.duration) - (A.de || 0); var m = a.outputModule(1); m.applyTemplate("H.264 - Match Render Settings - 40 Mbps"); m.file = f; rq.render();
+  for (var i = rq.numItems; i >= 1; i--) try { rq.item(i).remove(); } catch (x) {} app.project.save(); app.purge(PurgeTarget.IMAGE_CACHES); RV.log("render ok " + M.duration.toFixed(3)); } catch (e) { RV.log("ERRO " + RV.err(e)); } })();

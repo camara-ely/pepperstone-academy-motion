@@ -1,0 +1,3955 @@
+{
+ "formato": "m2-layout/1",
+ "painel": "C6b",
+ "largura": 1920,
+ "altura": 1080,
+ "unidade": "px no quadro final 1920x1080",
+ "fundo_kit": {
+  "navy": false,
+  "vidro": [
+   160,
+   79,
+   1760,
+   1001
+  ],
+  "obs": "vidro, quadrícula, moldura e transições vêm do kit do After; não importar"
+ },
+ "camadas": [
+  {
+   "tipo": "texto",
+   "nome": "título",
+   "kit": true,
+   "texto": "A rollover charge or credit applies",
+   "x": 546.25,
+   "y": 183,
+   "ancora": "lm",
+   "fonte": "Manrope",
+   "peso": 300,
+   "tamanho": 53.5,
+   "cor": "#161E38",
+   "destaque": {
+    "inicio": 2,
+    "fim": 27,
+    "cor": "#2F6BFF",
+    "peso": 500,
+    "modo": "color"
+   },
+   "caixa": [
+    546.25,
+    147,
+    1373.75,
+    223
+   ],
+   "id": "L001",
+   "grupo": "título",
+   "z": 1,
+   "chamada": {
+    "fn": "title",
+    "args": [
+     "A ",
+     "rollover charge or credit",
+     " applies"
+    ],
+    "kw": {
+     "y": 183,
+     "align": "c",
+     "mode": "color",
+     "x": null
+    }
+   }
+  },
+  {
+   "tipo": "cartao",
+   "nome": "calendário · cartão",
+   "x": 380,
+   "y": 380,
+   "w": 480,
+   "h": 360,
+   "raio": 28,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#FFFFFF",
+    "para": "#F6F9FF"
+   },
+   "opacidade": 1.0,
+   "traco": {
+    "cor": "#CDD9F4",
+    "largura": 1.5,
+    "opacidade": 1.0
+   },
+   "sombra": {
+    "desfoque": 28,
+    "dy": 10,
+    "opacidade": 0.235,
+    "cor": "#081230"
+   },
+   "id": "L002",
+   "grupo": "calendário",
+   "z": 2,
+   "chamada": {
+    "fn": "card",
+    "args": [
+     [
+      380,
+      380,
+      860,
+      740
+     ]
+    ],
+    "kw": {
+     "r": 28,
+     "navy": false,
+     "outline": null,
+     "ow": 3,
+     "a": 255,
+     "shadow": [
+      28,
+      10,
+      60
+     ]
+    }
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 380,
+   "y": 380,
+   "w": 480,
+   "h": 112.0,
+   "raio": 28,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#7C5CE8",
+    "para": "#5438B6"
+   },
+   "opacidade": 1.0,
+   "id": "L003",
+   "grupo": "calendário",
+   "z": 3,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      380,
+      380,
+      860,
+      492.0
+     ],
+     [
+      124,
+      92,
+      232
+     ],
+     [
+      84,
+      56,
+      182
+     ],
+     28,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 380,
+   "y": 452.0,
+   "w": 480,
+   "h": 42.0,
+   "raio": 0,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#FFFFFF",
+    "para": "#FDFEFF"
+   },
+   "opacidade": 1.0,
+   "id": "L004",
+   "grupo": "calendário",
+   "z": 4,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      380,
+      452.0,
+      860,
+      494.0
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      253,
+      254,
+      255
+     ],
+     0,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 486.2,
+   "y": 358,
+   "w": 18.0,
+   "h": 52,
+   "raio": 9,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#EBF0FC",
+    "para": "#BECAE6"
+   },
+   "opacidade": 1.0,
+   "id": "L005",
+   "grupo": "calendário",
+   "z": 5,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      486.2,
+      358,
+      504.2,
+      410
+     ],
+     [
+      235,
+      240,
+      252
+     ],
+     [
+      190,
+      202,
+      230
+     ],
+     9,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 735.8,
+   "y": 358,
+   "w": 18.0,
+   "h": 52,
+   "raio": 9,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#EBF0FC",
+    "para": "#BECAE6"
+   },
+   "opacidade": 1.0,
+   "id": "L006",
+   "grupo": "calendário",
+   "z": 6,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      735.8,
+      358,
+      753.8,
+      410
+     ],
+     [
+      235,
+      240,
+      252
+     ],
+     [
+      190,
+      202,
+      230
+     ],
+     9,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 436.528,
+   "y": 485.35,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L007",
+   "grupo": "calendário",
+   "z": 7,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      436.528,
+      485.35,
+      461.987,
+      510.81
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 493.442,
+   "y": 485.35,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L008",
+   "grupo": "calendário",
+   "z": 8,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      493.442,
+      485.35,
+      518.901,
+      510.81
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 550.356,
+   "y": 485.35,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L009",
+   "grupo": "calendário",
+   "z": 9,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      550.356,
+      485.35,
+      575.815,
+      510.81
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 607.27,
+   "y": 485.35,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L010",
+   "grupo": "calendário",
+   "z": 10,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      607.27,
+      485.35,
+      632.73,
+      510.81
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 664.185,
+   "y": 485.35,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L011",
+   "grupo": "calendário",
+   "z": 11,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      664.185,
+      485.35,
+      689.644,
+      510.81
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 721.099,
+   "y": 485.35,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L012",
+   "grupo": "calendário",
+   "z": 12,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      721.099,
+      485.35,
+      746.558,
+      510.81
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 778.013,
+   "y": 485.35,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L013",
+   "grupo": "calendário",
+   "z": 13,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      778.013,
+      485.35,
+      803.472,
+      510.81
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 436.528,
+   "y": 534.31,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L014",
+   "grupo": "calendário",
+   "z": 14,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      436.528,
+      534.31,
+      461.987,
+      559.77
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 493.442,
+   "y": 534.31,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L015",
+   "grupo": "calendário",
+   "z": 15,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      493.442,
+      534.31,
+      518.901,
+      559.77
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 550.356,
+   "y": 534.31,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L016",
+   "grupo": "calendário",
+   "z": 16,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      550.356,
+      534.31,
+      575.815,
+      559.77
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 607.27,
+   "y": 534.31,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L017",
+   "grupo": "calendário",
+   "z": 17,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      607.27,
+      534.31,
+      632.73,
+      559.77
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 664.185,
+   "y": 534.31,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L018",
+   "grupo": "calendário",
+   "z": 18,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      664.185,
+      534.31,
+      689.644,
+      559.77
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 721.099,
+   "y": 534.31,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L019",
+   "grupo": "calendário",
+   "z": 19,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      721.099,
+      534.31,
+      746.558,
+      559.77
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 778.013,
+   "y": 534.31,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L020",
+   "grupo": "calendário",
+   "z": 20,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      778.013,
+      534.31,
+      803.472,
+      559.77
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 436.528,
+   "y": 583.27,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L021",
+   "grupo": "calendário",
+   "z": 21,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      436.528,
+      583.27,
+      461.987,
+      608.73
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 493.442,
+   "y": 583.27,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L022",
+   "grupo": "calendário",
+   "z": 22,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      493.442,
+      583.27,
+      518.901,
+      608.73
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 550.356,
+   "y": 583.27,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L023",
+   "grupo": "calendário",
+   "z": 23,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      550.356,
+      583.27,
+      575.815,
+      608.73
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 607.27,
+   "y": 583.27,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L024",
+   "grupo": "calendário",
+   "z": 24,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      607.27,
+      583.27,
+      632.73,
+      608.73
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 664.185,
+   "y": 583.27,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L025",
+   "grupo": "calendário",
+   "z": 25,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      664.185,
+      583.27,
+      689.644,
+      608.73
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 721.099,
+   "y": 583.27,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L026",
+   "grupo": "calendário",
+   "z": 26,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      721.099,
+      583.27,
+      746.558,
+      608.73
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 778.013,
+   "y": 583.27,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L027",
+   "grupo": "calendário",
+   "z": 27,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      778.013,
+      583.27,
+      803.472,
+      608.73
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 436.528,
+   "y": 632.23,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L028",
+   "grupo": "calendário",
+   "z": 28,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      436.528,
+      632.23,
+      461.987,
+      657.69
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 493.442,
+   "y": 632.23,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L029",
+   "grupo": "calendário",
+   "z": 29,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      493.442,
+      632.23,
+      518.901,
+      657.69
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 550.356,
+   "y": 632.23,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L030",
+   "grupo": "calendário",
+   "z": 30,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      550.356,
+      632.23,
+      575.815,
+      657.69
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 607.27,
+   "y": 632.23,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L031",
+   "grupo": "calendário",
+   "z": 31,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      607.27,
+      632.23,
+      632.73,
+      657.69
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 664.185,
+   "y": 632.23,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#7C5CE8",
+    "para": "#7C5CE8"
+   },
+   "opacidade": 1.0,
+   "id": "L032",
+   "grupo": "calendário",
+   "z": 32,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      664.185,
+      632.23,
+      689.644,
+      657.69
+     ],
+     [
+      124,
+      92,
+      232
+     ],
+     [
+      124,
+      92,
+      232
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 721.099,
+   "y": 632.23,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#E7ECF8",
+    "para": "#E7ECF8"
+   },
+   "opacidade": 1.0,
+   "id": "L033",
+   "grupo": "calendário",
+   "z": 33,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      721.099,
+      632.23,
+      746.558,
+      657.69
+     ],
+     [
+      231,
+      236,
+      248
+     ],
+     [
+      231,
+      236,
+      248
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 778.013,
+   "y": 632.23,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#E7ECF8",
+    "para": "#E7ECF8"
+   },
+   "opacidade": 1.0,
+   "id": "L034",
+   "grupo": "calendário",
+   "z": 34,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      778.013,
+      632.23,
+      803.472,
+      657.69
+     ],
+     [
+      231,
+      236,
+      248
+     ],
+     [
+      231,
+      236,
+      248
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 436.528,
+   "y": 681.19,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#E7ECF8",
+    "para": "#E7ECF8"
+   },
+   "opacidade": 1.0,
+   "id": "L035",
+   "grupo": "calendário",
+   "z": 35,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      436.528,
+      681.19,
+      461.987,
+      706.65
+     ],
+     [
+      231,
+      236,
+      248
+     ],
+     [
+      231,
+      236,
+      248
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 493.442,
+   "y": 681.19,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#E7ECF8",
+    "para": "#E7ECF8"
+   },
+   "opacidade": 1.0,
+   "id": "L036",
+   "grupo": "calendário",
+   "z": 36,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      493.442,
+      681.19,
+      518.901,
+      706.65
+     ],
+     [
+      231,
+      236,
+      248
+     ],
+     [
+      231,
+      236,
+      248
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 550.356,
+   "y": 681.19,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#E7ECF8",
+    "para": "#E7ECF8"
+   },
+   "opacidade": 1.0,
+   "id": "L037",
+   "grupo": "calendário",
+   "z": 37,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      550.356,
+      681.19,
+      575.815,
+      706.65
+     ],
+     [
+      231,
+      236,
+      248
+     ],
+     [
+      231,
+      236,
+      248
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 607.27,
+   "y": 681.19,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#E7ECF8",
+    "para": "#E7ECF8"
+   },
+   "opacidade": 1.0,
+   "id": "L038",
+   "grupo": "calendário",
+   "z": 38,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      607.27,
+      681.19,
+      632.73,
+      706.65
+     ],
+     [
+      231,
+      236,
+      248
+     ],
+     [
+      231,
+      236,
+      248
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 664.185,
+   "y": 681.19,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#E7ECF8",
+    "para": "#E7ECF8"
+   },
+   "opacidade": 1.0,
+   "id": "L039",
+   "grupo": "calendário",
+   "z": 39,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      664.185,
+      681.19,
+      689.644,
+      706.65
+     ],
+     [
+      231,
+      236,
+      248
+     ],
+     [
+      231,
+      236,
+      248
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 721.099,
+   "y": 681.19,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#E7ECF8",
+    "para": "#E7ECF8"
+   },
+   "opacidade": 1.0,
+   "id": "L040",
+   "grupo": "calendário",
+   "z": 40,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      721.099,
+      681.19,
+      746.558,
+      706.65
+     ],
+     [
+      231,
+      236,
+      248
+     ],
+     [
+      231,
+      236,
+      248
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 778.013,
+   "y": 681.19,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#E7ECF8",
+    "para": "#E7ECF8"
+   },
+   "opacidade": 1.0,
+   "id": "L041",
+   "grupo": "calendário",
+   "z": 41,
+   "nome": "calendário · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      778.013,
+      681.19,
+      803.472,
+      706.65
+     ],
+     [
+      231,
+      236,
+      248
+     ],
+     [
+      231,
+      236,
+      248
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "elipse",
+   "x": 652.728,
+   "y": 620.774,
+   "w": 48.372,
+   "h": 48.372,
+   "preenchimento": null,
+   "traco": {
+    "cor": "#E24654",
+    "largura": 5,
+    "opacidade": 1.0
+   },
+   "id": "L042",
+   "grupo": "calendário",
+   "z": 42,
+   "nome": "calendário · elipse",
+   "chamada": {
+    "fn": "elipse",
+    "args": [
+     [
+      652.728,
+      620.774,
+      701.101,
+      669.146
+     ],
+     null,
+     [
+      226,
+      70,
+      84
+     ],
+     5
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "cartao",
+   "nome": "calendário seguinte · cartão",
+   "x": 1060,
+   "y": 380,
+   "w": 480,
+   "h": 360,
+   "raio": 28,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#FFFFFF",
+    "para": "#F6F9FF"
+   },
+   "opacidade": 1.0,
+   "traco": {
+    "cor": "#CDD9F4",
+    "largura": 1.5,
+    "opacidade": 1.0
+   },
+   "sombra": {
+    "desfoque": 28,
+    "dy": 10,
+    "opacidade": 0.235,
+    "cor": "#081230"
+   },
+   "id": "L043",
+   "grupo": "calendário seguinte",
+   "z": 43,
+   "chamada": {
+    "fn": "card",
+    "args": [
+     [
+      1060,
+      380,
+      1540,
+      740
+     ]
+    ],
+    "kw": {
+     "r": 28,
+     "navy": false,
+     "outline": null,
+     "ow": 3,
+     "a": 255,
+     "shadow": [
+      28,
+      10,
+      60
+     ]
+    }
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1060,
+   "y": 380,
+   "w": 480,
+   "h": 112.0,
+   "raio": 28,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#A48CF4",
+    "para": "#7C5CE8"
+   },
+   "opacidade": 1.0,
+   "id": "L044",
+   "grupo": "calendário seguinte",
+   "z": 44,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1060,
+      380,
+      1540,
+      492.0
+     ],
+     [
+      164,
+      140,
+      244
+     ],
+     [
+      124,
+      92,
+      232
+     ],
+     28,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1060,
+   "y": 452.0,
+   "w": 480,
+   "h": 42.0,
+   "raio": 0,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#FFFFFF",
+    "para": "#FDFEFF"
+   },
+   "opacidade": 1.0,
+   "id": "L045",
+   "grupo": "calendário seguinte",
+   "z": 45,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1060,
+      452.0,
+      1540,
+      494.0
+     ],
+     [
+      255,
+      255,
+      255
+     ],
+     [
+      253,
+      254,
+      255
+     ],
+     0,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1166.2,
+   "y": 358,
+   "w": 18.0,
+   "h": 52,
+   "raio": 9,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#EBF0FC",
+    "para": "#BECAE6"
+   },
+   "opacidade": 1.0,
+   "id": "L046",
+   "grupo": "calendário seguinte",
+   "z": 46,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1166.2,
+      358,
+      1184.2,
+      410
+     ],
+     [
+      235,
+      240,
+      252
+     ],
+     [
+      190,
+      202,
+      230
+     ],
+     9,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1415.8,
+   "y": 358,
+   "w": 18.0,
+   "h": 52,
+   "raio": 9,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#EBF0FC",
+    "para": "#BECAE6"
+   },
+   "opacidade": 1.0,
+   "id": "L047",
+   "grupo": "calendário seguinte",
+   "z": 47,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1415.8,
+      358,
+      1433.8,
+      410
+     ],
+     [
+      235,
+      240,
+      252
+     ],
+     [
+      190,
+      202,
+      230
+     ],
+     9,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1116.528,
+   "y": 485.35,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L048",
+   "grupo": "calendário seguinte",
+   "z": 48,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1116.528,
+      485.35,
+      1141.987,
+      510.81
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1173.442,
+   "y": 485.35,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L049",
+   "grupo": "calendário seguinte",
+   "z": 49,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1173.442,
+      485.35,
+      1198.901,
+      510.81
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1230.356,
+   "y": 485.35,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L050",
+   "grupo": "calendário seguinte",
+   "z": 50,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1230.356,
+      485.35,
+      1255.815,
+      510.81
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1287.27,
+   "y": 485.35,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L051",
+   "grupo": "calendário seguinte",
+   "z": 51,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1287.27,
+      485.35,
+      1312.73,
+      510.81
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1344.185,
+   "y": 485.35,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L052",
+   "grupo": "calendário seguinte",
+   "z": 52,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1344.185,
+      485.35,
+      1369.644,
+      510.81
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1401.099,
+   "y": 485.35,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L053",
+   "grupo": "calendário seguinte",
+   "z": 53,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1401.099,
+      485.35,
+      1426.558,
+      510.81
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1458.013,
+   "y": 485.35,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L054",
+   "grupo": "calendário seguinte",
+   "z": 54,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1458.013,
+      485.35,
+      1483.472,
+      510.81
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1116.528,
+   "y": 534.31,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L055",
+   "grupo": "calendário seguinte",
+   "z": 55,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1116.528,
+      534.31,
+      1141.987,
+      559.77
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1173.442,
+   "y": 534.31,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L056",
+   "grupo": "calendário seguinte",
+   "z": 56,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1173.442,
+      534.31,
+      1198.901,
+      559.77
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1230.356,
+   "y": 534.31,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L057",
+   "grupo": "calendário seguinte",
+   "z": 57,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1230.356,
+      534.31,
+      1255.815,
+      559.77
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1287.27,
+   "y": 534.31,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L058",
+   "grupo": "calendário seguinte",
+   "z": 58,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1287.27,
+      534.31,
+      1312.73,
+      559.77
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1344.185,
+   "y": 534.31,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L059",
+   "grupo": "calendário seguinte",
+   "z": 59,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1344.185,
+      534.31,
+      1369.644,
+      559.77
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1401.099,
+   "y": 534.31,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L060",
+   "grupo": "calendário seguinte",
+   "z": 60,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1401.099,
+      534.31,
+      1426.558,
+      559.77
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1458.013,
+   "y": 534.31,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L061",
+   "grupo": "calendário seguinte",
+   "z": 61,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1458.013,
+      534.31,
+      1483.472,
+      559.77
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1116.528,
+   "y": 583.27,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L062",
+   "grupo": "calendário seguinte",
+   "z": 62,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1116.528,
+      583.27,
+      1141.987,
+      608.73
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1173.442,
+   "y": 583.27,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L063",
+   "grupo": "calendário seguinte",
+   "z": 63,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1173.442,
+      583.27,
+      1198.901,
+      608.73
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1230.356,
+   "y": 583.27,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L064",
+   "grupo": "calendário seguinte",
+   "z": 64,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1230.356,
+      583.27,
+      1255.815,
+      608.73
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1287.27,
+   "y": 583.27,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L065",
+   "grupo": "calendário seguinte",
+   "z": 65,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1287.27,
+      583.27,
+      1312.73,
+      608.73
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1344.185,
+   "y": 583.27,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L066",
+   "grupo": "calendário seguinte",
+   "z": 66,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1344.185,
+      583.27,
+      1369.644,
+      608.73
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1401.099,
+   "y": 583.27,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L067",
+   "grupo": "calendário seguinte",
+   "z": 67,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1401.099,
+      583.27,
+      1426.558,
+      608.73
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1458.013,
+   "y": 583.27,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L068",
+   "grupo": "calendário seguinte",
+   "z": 68,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1458.013,
+      583.27,
+      1483.472,
+      608.73
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1116.528,
+   "y": 632.23,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L069",
+   "grupo": "calendário seguinte",
+   "z": 69,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1116.528,
+      632.23,
+      1141.987,
+      657.69
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1173.442,
+   "y": 632.23,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L070",
+   "grupo": "calendário seguinte",
+   "z": 70,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1173.442,
+      632.23,
+      1198.901,
+      657.69
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1230.356,
+   "y": 632.23,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L071",
+   "grupo": "calendário seguinte",
+   "z": 71,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1230.356,
+      632.23,
+      1255.815,
+      657.69
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1287.27,
+   "y": 632.23,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L072",
+   "grupo": "calendário seguinte",
+   "z": 72,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1287.27,
+      632.23,
+      1312.73,
+      657.69
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1344.185,
+   "y": 632.23,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L073",
+   "grupo": "calendário seguinte",
+   "z": 73,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1344.185,
+      632.23,
+      1369.644,
+      657.69
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1401.099,
+   "y": 632.23,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L074",
+   "grupo": "calendário seguinte",
+   "z": 74,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1401.099,
+      632.23,
+      1426.558,
+      657.69
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1458.013,
+   "y": 632.23,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L075",
+   "grupo": "calendário seguinte",
+   "z": 75,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1458.013,
+      632.23,
+      1483.472,
+      657.69
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1116.528,
+   "y": 681.19,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L076",
+   "grupo": "calendário seguinte",
+   "z": 76,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1116.528,
+      681.19,
+      1141.987,
+      706.65
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1173.442,
+   "y": 681.19,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L077",
+   "grupo": "calendário seguinte",
+   "z": 77,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1173.442,
+      681.19,
+      1198.901,
+      706.65
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1230.356,
+   "y": 681.19,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L078",
+   "grupo": "calendário seguinte",
+   "z": 78,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1230.356,
+      681.19,
+      1255.815,
+      706.65
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1287.27,
+   "y": 681.19,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L079",
+   "grupo": "calendário seguinte",
+   "z": 79,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1287.27,
+      681.19,
+      1312.73,
+      706.65
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1344.185,
+   "y": 681.19,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L080",
+   "grupo": "calendário seguinte",
+   "z": 80,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1344.185,
+      681.19,
+      1369.644,
+      706.65
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1401.099,
+   "y": 681.19,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L081",
+   "grupo": "calendário seguinte",
+   "z": 81,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1401.099,
+      681.19,
+      1426.558,
+      706.65
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 1458.013,
+   "y": 681.19,
+   "w": 25.459,
+   "h": 25.459,
+   "raio": 7.129,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#CED9F3",
+    "para": "#CED9F3"
+   },
+   "opacidade": 1.0,
+   "id": "L082",
+   "grupo": "calendário seguinte",
+   "z": 82,
+   "nome": "calendário seguinte · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      1458.013,
+      681.19,
+      1483.472,
+      706.65
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     [
+      206,
+      217,
+      243
+     ],
+     7.129,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "caminho",
+   "nome": "rollover · curva",
+   "pontos": [
+    [
+     710.914,
+     644.96
+    ],
+    [
+     726.995,
+     644.803
+    ],
+    [
+     742.388,
+     644.344
+    ],
+    [
+     757.115,
+     643.598
+    ],
+    [
+     771.199,
+     642.581
+    ],
+    [
+     784.659,
+     641.309
+    ],
+    [
+     797.519,
+     639.799
+    ],
+    [
+     809.801,
+     638.065
+    ],
+    [
+     821.524,
+     636.124
+    ],
+    [
+     832.712,
+     633.992
+    ],
+    [
+     843.386,
+     631.685
+    ],
+    [
+     853.567,
+     629.219
+    ],
+    [
+     863.278,
+     626.609
+    ],
+    [
+     872.539,
+     623.871
+    ],
+    [
+     881.373,
+     621.023
+    ],
+    [
+     889.801,
+     618.078
+    ],
+    [
+     897.845,
+     615.054
+    ],
+    [
+     905.527,
+     611.966
+    ],
+    [
+     912.868,
+     608.831
+    ],
+    [
+     919.89,
+     605.663
+    ],
+    [
+     926.614,
+     602.48
+    ],
+    [
+     933.063,
+     599.297
+    ],
+    [
+     939.257,
+     596.129
+    ],
+    [
+     945.219,
+     592.994
+    ],
+    [
+     950.971,
+     589.906
+    ],
+    [
+     956.533,
+     586.882
+    ],
+    [
+     961.927,
+     583.937
+    ],
+    [
+     967.176,
+     581.089
+    ],
+    [
+     972.301,
+     578.351
+    ],
+    [
+     977.323,
+     575.741
+    ],
+    [
+     982.264,
+     573.275
+    ],
+    [
+     987.147,
+     570.968
+    ],
+    [
+     991.991,
+     568.836
+    ],
+    [
+     996.82,
+     566.895
+    ],
+    [
+     1001.655,
+     565.161
+    ],
+    [
+     1006.517,
+     563.651
+    ],
+    [
+     1011.429,
+     562.379
+    ],
+    [
+     1016.411,
+     561.362
+    ],
+    [
+     1021.486,
+     560.616
+    ],
+    [
+     1026.675,
+     560.157
+    ],
+    [
+     1032.0,
+     560.0
+    ]
+   ],
+   "bezier": [
+    [
+     710.914,
+     644.96
+    ],
+    [
+     930,
+     644.96
+    ],
+    [
+     960,
+     560
+    ],
+    [
+     1032,
+     560
+    ]
+   ],
+   "fechado": false,
+   "traco": {
+    "cor": "#7C5CE8",
+    "largura": 5,
+    "opacidade": 1.0
+   },
+   "id": "L083",
+   "grupo": "rollover",
+   "z": 83,
+   "chamada": {
+    "fn": "curva",
+    "args": [
+     [
+      710.914,
+      644.96
+     ],
+     [
+      930,
+      644.96
+     ],
+     [
+      960,
+      560
+     ],
+     [
+      1032,
+      560
+     ],
+     [
+      124,
+      92,
+      232
+     ],
+     5,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "caminho",
+   "pontos": [
+    [
+     1022.0,
+     545.6
+    ],
+    [
+     1040.0,
+     560.0
+    ],
+    [
+     1022.0,
+     574.4
+    ]
+   ],
+   "fechado": false,
+   "traco": {
+    "cor": "#7C5CE8",
+    "largura": 5,
+    "opacidade": 1.0
+   },
+   "id": "L084",
+   "grupo": "rollover",
+   "z": 84,
+   "nome": "rollover · caminho",
+   "chamada": {
+    "fn": "line",
+    "args": [
+     [
+      [
+       1022.0,
+       545.6
+      ],
+      [
+       1040.0,
+       560.0
+      ],
+      [
+       1022.0,
+       574.4
+      ]
+     ],
+     [
+      124,
+      92,
+      232
+     ],
+     5,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "cartao",
+   "nome": "charge · chip Rollover charge · fundo",
+   "x": 667.5,
+   "y": 811.4,
+   "w": 265.0,
+   "h": 53.2,
+   "raio": 26.6,
+   "preenchimento": {
+    "tipo": "cor",
+    "cor": "#E24654"
+   },
+   "traco": null,
+   "sombra": {
+    "desfoque": 12,
+    "dy": 8,
+    "opacidade": 0.275,
+    "cor": "#081230"
+   },
+   "id": "L085",
+   "grupo": "charge · chip Rollover charge",
+   "z": 85,
+   "chamada": {
+    "fn": "chip_fundo",
+    "args": [
+     800,
+     838,
+     "Rollover charge",
+     [
+      226,
+      70,
+      84
+     ],
+     28,
+     true,
+     265.0
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "texto",
+   "nome": "charge · chip Rollover charge · texto",
+   "texto": "Rollover charge",
+   "x": 800,
+   "y": 838,
+   "ancora": "mm",
+   "fonte": "Manrope",
+   "peso": 600,
+   "tamanho": 28,
+   "cor": "#F4F7FF",
+   "caixa": [
+    667.5,
+    811.4,
+    932.5,
+    864.6
+   ],
+   "id": "L086",
+   "grupo": "charge · chip Rollover charge",
+   "z": 86,
+   "chamada": {
+    "fn": "text",
+    "args": [
+     800,
+     838,
+     "Rollover charge",
+     28,
+     [
+      244,
+      247,
+      255
+     ],
+     600,
+     "mm",
+     false
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "cartao",
+   "nome": "credit · chip Rollover credit · fundo",
+   "x": 994.25,
+   "y": 811.4,
+   "w": 251.5,
+   "h": 53.2,
+   "raio": 26.6,
+   "preenchimento": {
+    "tipo": "cor",
+    "cor": "#20B270"
+   },
+   "traco": null,
+   "sombra": {
+    "desfoque": 12,
+    "dy": 8,
+    "opacidade": 0.275,
+    "cor": "#081230"
+   },
+   "id": "L087",
+   "grupo": "credit · chip Rollover credit",
+   "z": 87,
+   "chamada": {
+    "fn": "chip_fundo",
+    "args": [
+     1120,
+     838,
+     "Rollover credit",
+     [
+      32,
+      178,
+      112
+     ],
+     28,
+     true,
+     251.5
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "texto",
+   "nome": "credit · chip Rollover credit · texto",
+   "texto": "Rollover credit",
+   "x": 1120,
+   "y": 838,
+   "ancora": "mm",
+   "fonte": "Manrope",
+   "peso": 600,
+   "tamanho": 28,
+   "cor": "#F4F7FF",
+   "caixa": [
+    994.25,
+    811.4,
+    1245.75,
+    864.6
+   ],
+   "id": "L088",
+   "grupo": "credit · chip Rollover credit",
+   "z": 88,
+   "chamada": {
+    "fn": "text",
+    "args": [
+     1120,
+     838,
+     "Rollover credit",
+     28,
+     [
+      244,
+      247,
+      255
+     ],
+     600,
+     "mm",
+     false
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "texto",
+   "nome": "ou · or",
+   "texto": "or",
+   "x": 962,
+   "y": 838,
+   "ancora": "mm",
+   "fonte": "Manrope",
+   "peso": 600,
+   "tamanho": 28,
+   "cor": "#54607E",
+   "caixa": [
+    948.0,
+    833.5,
+    976.0,
+    849.5
+   ],
+   "id": "L089",
+   "grupo": "ou",
+   "z": 89,
+   "chamada": {
+    "fn": "text",
+    "args": [
+     962,
+     838,
+     "or",
+     28,
+     [
+      84,
+      96,
+      126
+     ],
+     600,
+     "mm",
+     false
+    ],
+    "kw": {}
+   }
+  }
+ ]
+}

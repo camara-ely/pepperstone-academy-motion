@@ -1,0 +1,586 @@
+{
+ "formato": "m2-layout/1",
+ "painel": "D2b",
+ "largura": 1920,
+ "altura": 1080,
+ "unidade": "px no quadro final 1920x1080",
+ "fundo_kit": {
+  "navy": false,
+  "vidro": [
+   160,
+   79,
+   1760,
+   1001
+  ],
+  "obs": "vidro, quadrícula, moldura e transições vêm do kit do After; não importar"
+ },
+ "camadas": [
+  {
+   "tipo": "texto",
+   "nome": "título",
+   "kit": true,
+   "texto": "But daily funding applies",
+   "x": 658.25,
+   "y": 183,
+   "ancora": "lm",
+   "fonte": "Manrope",
+   "peso": 300,
+   "tamanho": 53.5,
+   "cor": "#161E38",
+   "destaque": {
+    "inicio": 4,
+    "fim": 17,
+    "cor": "#2F6BFF",
+    "peso": 500,
+    "modo": "color"
+   },
+   "caixa": [
+    658.25,
+    147,
+    1261.75,
+    223
+   ],
+   "id": "L001",
+   "grupo": "título",
+   "z": 1,
+   "chamada": {
+    "fn": "title",
+    "args": [
+     "But ",
+     "daily funding",
+     " applies"
+    ],
+    "kw": {
+     "y": 183,
+     "align": "c",
+     "mode": "color",
+     "x": null
+    }
+   }
+  },
+  {
+   "tipo": "cartao",
+   "nome": "cash cfd · cartão",
+   "x": 510.0,
+   "y": 310,
+   "w": 900.0,
+   "h": 440,
+   "raio": 28,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#FFFFFF",
+    "para": "#F6F9FF"
+   },
+   "opacidade": 1.0,
+   "traco": {
+    "cor": "#CDD9F4",
+    "largura": 1.5,
+    "opacidade": 1.0
+   },
+   "sombra": {
+    "desfoque": 28,
+    "dy": 10,
+    "opacidade": 0.216,
+    "cor": "#081230"
+   },
+   "id": "L002",
+   "grupo": "cash cfd",
+   "z": 2,
+   "chamada": {
+    "fn": "card",
+    "args": [
+     [
+      510.0,
+      310,
+      1410.0,
+      750
+     ]
+    ],
+    "kw": {
+     "r": 28,
+     "navy": false,
+     "outline": null,
+     "ow": 3,
+     "a": 255,
+     "shadow": [
+      28,
+      10,
+      55
+     ]
+    }
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 852.75,
+   "y": 346,
+   "w": 8.0,
+   "h": 40,
+   "raio": 4,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#2F6BFF",
+    "para": "#2F6BFF"
+   },
+   "opacidade": 1.0,
+   "id": "L003",
+   "grupo": "cash cfd",
+   "z": 3,
+   "nome": "cash cfd · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      852.75,
+      346,
+      860.75,
+      386
+     ],
+     [
+      47,
+      107,
+      255
+     ],
+     [
+      47,
+      107,
+      255
+     ],
+     4,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "texto",
+   "nome": "cash cfd · Cash CFD",
+   "texto": "Cash CFD",
+   "x": 880.75,
+   "y": 366,
+   "ancora": "lm",
+   "fonte": "Manrope",
+   "peso": 700,
+   "tamanho": 40,
+   "cor": "#161E38",
+   "caixa": [
+    881.0,
+    351.5,
+    1067.5,
+    382.0
+   ],
+   "id": "L004",
+   "grupo": "cash cfd",
+   "z": 4,
+   "chamada": {
+    "fn": "text",
+    "args": [
+     880.75,
+     366,
+     "Cash CFD",
+     40,
+     [
+      22,
+      30,
+      56
+     ],
+     700,
+     "lm",
+     false
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 583.0,
+   "y": 422,
+   "w": 360.0,
+   "h": 218,
+   "raio": 20,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#E0353B",
+    "para": "#C02D32"
+   },
+   "opacidade": 1.0,
+   "id": "L005",
+   "grupo": "cash cfd · sell",
+   "z": 5,
+   "nome": "cash cfd · sell · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      583.0,
+      422,
+      943.0,
+      640
+     ],
+     [
+      224,
+      53,
+      59
+     ],
+     [
+      192,
+      45,
+      50
+     ],
+     20,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "texto",
+   "nome": "cash cfd · sell · Sell",
+   "texto": "Sell",
+   "x": 763.0,
+   "y": 531.0,
+   "ancora": "mm",
+   "fonte": "Manrope",
+   "peso": 700,
+   "tamanho": 40,
+   "cor": "#FFFFFF",
+   "caixa": [
+    726.5,
+    516.5,
+    799.5,
+    547.0
+   ],
+   "id": "L006",
+   "grupo": "cash cfd · sell",
+   "z": 6,
+   "chamada": {
+    "fn": "text",
+    "args": [
+     763.0,
+     531.0,
+     "Sell",
+     40,
+     [
+      255,
+      255,
+      255
+     ],
+     700,
+     "mm",
+     false
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 977.0,
+   "y": 422,
+   "w": 360.0,
+   "h": 218,
+   "raio": 20,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#16A05A",
+    "para": "#12894D"
+   },
+   "opacidade": 1.0,
+   "id": "L007",
+   "grupo": "cash cfd · buy",
+   "z": 7,
+   "nome": "cash cfd · buy · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      977.0,
+      422,
+      1337.0,
+      640
+     ],
+     [
+      22,
+      160,
+      90
+     ],
+     [
+      18,
+      137,
+      77
+     ],
+     20,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "texto",
+   "nome": "cash cfd · buy · Buy",
+   "texto": "Buy",
+   "x": 1157.0,
+   "y": 531.0,
+   "ancora": "mm",
+   "fonte": "Manrope",
+   "peso": 700,
+   "tamanho": 40,
+   "cor": "#FFFFFF",
+   "caixa": [
+    1120.0,
+    517.0,
+    1194.0,
+    556.0
+   ],
+   "id": "L008",
+   "grupo": "cash cfd · buy",
+   "z": 8,
+   "chamada": {
+    "fn": "text",
+    "args": [
+     1157.0,
+     531.0,
+     "Buy",
+     40,
+     [
+      255,
+      255,
+      255
+     ],
+     700,
+     "mm",
+     false
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "caminho",
+   "pontos": [
+    [
+     943.0,
+     654
+    ],
+    [
+     943.0,
+     674
+    ]
+   ],
+   "fechado": false,
+   "traco": {
+    "cor": "#2F6BFF",
+    "largura": 4,
+    "opacidade": 1.0
+   },
+   "id": "L009",
+   "grupo": "cash cfd · spread",
+   "z": 9,
+   "nome": "cash cfd · spread · caminho",
+   "chamada": {
+    "fn": "line",
+    "args": [
+     [
+      [
+       943.0,
+       654
+      ],
+      [
+       943.0,
+       674
+      ]
+     ],
+     [
+      47,
+      107,
+      255
+     ],
+     4,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "caminho",
+   "pontos": [
+    [
+     977.0,
+     654
+    ],
+    [
+     977.0,
+     674
+    ]
+   ],
+   "fechado": false,
+   "traco": {
+    "cor": "#2F6BFF",
+    "largura": 4,
+    "opacidade": 1.0
+   },
+   "id": "L010",
+   "grupo": "cash cfd · spread",
+   "z": 10,
+   "nome": "cash cfd · spread · caminho",
+   "chamada": {
+    "fn": "line",
+    "args": [
+     [
+      [
+       977.0,
+       654
+      ],
+      [
+       977.0,
+       674
+      ]
+     ],
+     [
+      47,
+      107,
+      255
+     ],
+     4,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "caminho",
+   "pontos": [
+    [
+     943.0,
+     664
+    ],
+    [
+     977.0,
+     664
+    ]
+   ],
+   "fechado": false,
+   "traco": {
+    "cor": "#2F6BFF",
+    "largura": 4,
+    "opacidade": 1.0
+   },
+   "id": "L011",
+   "grupo": "cash cfd · spread",
+   "z": 11,
+   "nome": "cash cfd · spread · caminho",
+   "chamada": {
+    "fn": "line",
+    "args": [
+     [
+      [
+       943.0,
+       664
+      ],
+      [
+       977.0,
+       664
+      ]
+     ],
+     [
+      47,
+      107,
+      255
+     ],
+     4,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "texto",
+   "nome": "cash cfd · spread · Spread",
+   "texto": "Spread",
+   "x": 960,
+   "y": 706,
+   "ancora": "mm",
+   "fonte": "Manrope",
+   "peso": 600,
+   "tamanho": 28,
+   "cor": "#2F6BFF",
+   "caixa": [
+    912.5,
+    696.5,
+    1007.5,
+    723.5
+   ],
+   "id": "L012",
+   "grupo": "cash cfd · spread",
+   "z": 12,
+   "chamada": {
+    "fn": "text",
+    "args": [
+     960,
+     706,
+     "Spread",
+     28,
+     [
+      47,
+      107,
+      255
+     ],
+     600,
+     "mm",
+     false
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "imagem",
+   "objeto": "cifrao",
+   "arquivo": "D2b_assets/cifrao_01.png",
+   "x": 764,
+   "y": 814,
+   "w": 79,
+   "h": 73,
+   "id": "L013",
+   "grupo": "funding",
+   "z": 13,
+   "nome": "funding · imagem"
+  },
+  {
+   "tipo": "texto",
+   "nome": "funding · Daily funding applies",
+   "texto": "Daily funding applies",
+   "x": 856,
+   "y": 850,
+   "ancora": "lm",
+   "fonte": "Manrope",
+   "peso": 600,
+   "tamanho": 30,
+   "cor": "#161E38",
+   "caixa": [
+    856.0,
+    839.5,
+    1151.0,
+    869.0
+   ],
+   "id": "L014",
+   "grupo": "funding",
+   "z": 14,
+   "chamada": {
+    "fn": "text",
+    "args": [
+     856,
+     850,
+     "Daily funding applies",
+     30,
+     [
+      22,
+      30,
+      56
+     ],
+     600,
+     "lm",
+     false
+    ],
+    "kw": {}
+   }
+  }
+ ]
+}

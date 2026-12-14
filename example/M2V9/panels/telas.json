@@ -1,0 +1,452 @@
+[
+ {
+  "id": "A1",
+  "t_vo_atual": 17.38,
+  "t_novo_estimado": 18.92,
+  "frase": "What's different is how they're priced,",
+  "titulo": "How they're priced",
+  "navy": true,
+  "heroi": 42,
+  "camadas": 12
+ },
+ {
+  "id": "A2",
+  "t_vo_atual": 19.46,
+  "t_novo_estimado": 21.04,
+  "frase": "and how costs show up over time.",
+  "titulo": "How costs show up over time",
+  "navy": true,
+  "heroi": 42,
+  "camadas": 14
+ },
+ {
+  "id": "B1a",
+  "t_vo_atual": 21.4,
+  "t_novo_estimado": 23.33,
+  "frase": "A cash CFD tracks the current market price",
+  "titulo": "A cash CFD tracks the current market price",
+  "navy": false,
+  "heroi": 37,
+  "camadas": 7
+ },
+ {
+  "id": "B1b",
+  "t_vo_atual": 24.9,
+  "t_novo_estimado": 26.54,
+  "frase": "where the market is trading right now.",
+  "titulo": "A cash CFD tracks the current market price",
+  "navy": false,
+  "heroi": 37,
+  "camadas": 9
+ },
+ {
+  "id": "B2a",
+  "t_vo_atual": 26.98,
+  "t_novo_estimado": 28.5,
+  "frase": "There's no expiry date",
+  "titulo": "There's no expiry date",
+  "navy": false,
+  "heroi": 37,
+  "camadas": 9
+ },
+ {
+  "id": "B2b",
+  "t_vo_atual": 28.56,
+  "t_novo_estimado": 30.08,
+  "frase": "the position stays open until you close it.",
+  "titulo": "It stays open until you close it",
+  "navy": false,
+  "heroi": 37,
+  "camadas": 11
+ },
+ {
+  "id": "B3",
+  "t_vo_atual": 31.04,
+  "t_novo_estimado": 32.54,
+  "frase": "If you hold a cash CFD overnight,",
+  "titulo": "Hold a cash CFD overnight",
+  "navy": false,
+  "heroi": 37,
+  "camadas": 12
+ },
+ {
+  "id": "B4a",
+  "t_vo_atual": 33.2,
+  "t_novo_estimado": 34.79,
+  "frase": "a funding adjustment applies.",
+  "titulo": "A funding adjustment applies",
+  "navy": false,
+  "heroi": 37,
+  "camadas": 15
+ },
+ {
+  "id": "B4b",
+  "t_vo_atual": 35.06,
+  "t_novo_estimado": 36.54,
+  "frase": "That's the cost of keeping the position open from one day to the next.",
+  "titulo": "The cost of keeping the position open",
+  "navy": false,
+  "heroi": 37,
+  "camadas": 17
+ },
+ {
+  "id": "B5a",
+  "t_vo_atual": 38.96,
+  "t_novo_estimado": 40.46,
+  "frase": "Hold the position longer,",
+  "titulo": "Hold the position longer",
+  "navy": false,
+  "heroi": 37,
+  "camadas": 22
+ },
+ {
+  "id": "B5b",
+  "t_vo_atual": 40.4,
+  "t_novo_estimado": 41.96,
+  "frase": "and those daily funding costs can start to add up.",
+  "titulo": "Daily funding costs can add up",
+  "navy": false,
+  "heroi": 37,
+  "camadas": 30
+ },
+ {
+  "id": "C1a",
+  "t_vo_atual": 47.38,
+  "t_novo_estimado": 49.25,
+  "frase": "The key difference is that forward CFDs",
+  "titulo": "The key difference",
+  "navy": false,
+  "heroi": 28,
+  "camadas": 13
+ },
+ {
+  "id": "C1b",
+  "t_vo_atual": 49.6,
+  "t_novo_estimado": 51.5,
+  "frase": "don't track the current cash price.",
+  "titulo": "Forward CFDs don't track the cash price",
+  "navy": false,
+  "heroi": 28,
+  "camadas": 16
+ },
+ {
+  "id": "C2a",
+  "t_vo_atual": 52.76,
+  "t_novo_estimado": 54.21,
+  "frase": "They're based on an underlying futures contract, a market price agreed",
+  "titulo": "Based on a futures contract",
+  "navy": false,
+  "heroi": 27,
+  "camadas": 11
+ },
+ {
+  "id": "C2b",
+  "t_vo_atual": 56.3,
+  "t_novo_estimado": 58.08,
+  "frase": "for a set date in the future.",
+  "titulo": "A price agreed for a set date",
+  "navy": false,
+  "heroi": 27,
+  "camadas": 21
+ },
+ {
+  "id": "C3a",
+  "t_vo_atual": 58.06,
+  "t_novo_estimado": 59.83,
+  "frase": "Because of that, forward CFDs always have",
+  "titulo": "A fixed expiry date",
+  "navy": false,
+  "heroi": 27,
+  "camadas": 41
+ },
+ {
+  "id": "C3b",
+  "t_vo_atual": 61.3,
+  "t_novo_estimado": 62.83,
+  "frase": "a fixed expiry date.",
+  "titulo": "A fixed expiry date",
+  "navy": false,
+  "heroi": 27,
+  "camadas": 45
+ },
+ {
+  "id": "C4a",
+  "t_vo_atual": 62.92,
+  "t_novo_estimado": 64.33,
+  "frase": "With forward CFDs,",
+  "titulo": "No overnight funding charge",
+  "navy": false,
+  "heroi": 31,
+  "camadas": 43
+ },
+ {
+  "id": "C4b",
+  "t_vo_atual": 64.64,
+  "t_novo_estimado": 65.96,
+  "frase": "there's no overnight funding charge.",
+  "titulo": "No overnight funding charge",
+  "navy": false,
+  "heroi": 31,
+  "camadas": 46
+ },
+ {
+  "id": "C5a",
+  "t_vo_atual": 66.56,
+  "t_novo_estimado": 68.0,
+  "frase": "Instead, the cost of holding the position",
+  "titulo": "The cost of holding the position",
+  "navy": false,
+  "heroi": 25,
+  "camadas": 7
+ },
+ {
+  "id": "C5b",
+  "t_vo_atual": 69.1,
+  "t_novo_estimado": 70.42,
+  "frase": "is reflected in the price itself.",
+  "titulo": "Reflected in the price itself",
+  "navy": false,
+  "heroi": 24,
+  "camadas": 4
+ },
+ {
+  "id": "C6a",
+  "t_vo_atual": null,
+  "t_novo_estimado": 72.33,
+  "frase": "And if you hold the position past the expiry,",
+  "titulo": "If you hold past the expiry",
+  "navy": false,
+  "heroi": 30,
+  "camadas": 84
+ },
+ {
+  "id": "C6b",
+  "t_vo_atual": null,
+  "t_novo_estimado": 75.25,
+  "frase": "a rollover charge or credit applies.",
+  "titulo": "A rollover charge or credit applies",
+  "navy": false,
+  "heroi": 30,
+  "camadas": 89
+ },
+ {
+  "id": "C7a",
+  "t_vo_atual": 71.2,
+  "t_novo_estimado": 77.92,
+  "frase": "That means the forward price will usually differ from the cash price –",
+  "titulo": "The forward price will usually differ",
+  "navy": false,
+  "heroi": 34,
+  "camadas": 9
+ },
+ {
+  "id": "C7b",
+  "t_vo_atual": 74.85,
+  "t_novo_estimado": 81.71,
+  "frase": "sometimes higher,",
+  "titulo": "The forward price will usually differ",
+  "navy": false,
+  "heroi": 34,
+  "camadas": 11
+ },
+ {
+  "id": "C7c",
+  "t_vo_atual": 75.97,
+  "t_novo_estimado": 82.79,
+  "frase": "sometimes lower.",
+  "titulo": "The forward price will usually differ",
+  "navy": false,
+  "heroi": 34,
+  "camadas": 13
+ },
+ {
+  "id": "D1a",
+  "t_vo_atual": 77.46,
+  "t_novo_estimado": 84.21,
+  "frase": "And because these contracts are priced differently,",
+  "titulo": "Priced differently",
+  "navy": false,
+  "heroi": 23,
+  "camadas": 6
+ },
+ {
+  "id": "D1b",
+  "t_vo_atual": 80.2,
+  "t_novo_estimado": 87.0,
+  "frase": "the spread will be different to a cash CFD.",
+  "titulo": "The spread will be different",
+  "navy": false,
+  "heroi": 23,
+  "camadas": 10
+ },
+ {
+  "id": "D2a",
+  "t_vo_atual": null,
+  "t_novo_estimado": 89.75,
+  "frase": "Cash CFDs often have tighter spreads,",
+  "titulo": "Cash CFDs often have tighter spreads",
+  "navy": false,
+  "heroi": 27,
+  "camadas": 12
+ },
+ {
+  "id": "D2b",
+  "t_vo_atual": null,
+  "t_novo_estimado": 92.54,
+  "frase": "but daily funding applies.",
+  "titulo": "But daily funding applies",
+  "navy": false,
+  "heroi": 27,
+  "camadas": 14
+ },
+ {
+  "id": "D3a",
+  "t_vo_atual": null,
+  "t_novo_estimado": 94.29,
+  "frase": "Forward CFDs often have wider spreads,",
+  "titulo": "Forward CFDs often have wider spreads",
+  "navy": false,
+  "heroi": 32,
+  "camadas": 25
+ },
+ {
+  "id": "D3b",
+  "t_vo_atual": null,
+  "t_novo_estimado": 96.96,
+  "frase": "but no daily funding.",
+  "titulo": "But no daily funding",
+  "navy": false,
+  "heroi": 32,
+  "camadas": 28
+ },
+ {
+  "id": "D4a",
+  "t_vo_atual": null,
+  "t_novo_estimado": 98.58,
+  "frase": "Which one fits can depend on",
+  "titulo": "Which one fits?",
+  "navy": false,
+  "heroi": 37,
+  "camadas": 32
+ },
+ {
+  "id": "D4b",
+  "t_vo_atual": null,
+  "t_novo_estimado": 100.5,
+  "frase": "how long you plan to hold the position.",
+  "titulo": "It can depend on how long you hold",
+  "navy": false,
+  "heroi": 37,
+  "camadas": 32
+ },
+ {
+  "id": "D5a",
+  "t_vo_atual": 95.66,
+  "t_novo_estimado": 103.0,
+  "frase": "Neither contract is “better”.",
+  "titulo": "Neither contract is “better”",
+  "navy": false,
+  "heroi": 31,
+  "camadas": 9
+ },
+ {
+  "id": "D5b",
+  "t_vo_atual": 97.56,
+  "t_novo_estimado": 105.0,
+  "frase": "They just handle costs in different ways.",
+  "titulo": "They handle costs in different ways",
+  "navy": false,
+  "heroi": 31,
+  "camadas": 14
+ },
+ {
+  "id": "E1a",
+  "t_vo_atual": 100.24,
+  "t_novo_estimado": 107.54,
+  "frase": "Expiry dates,",
+  "titulo": "They vary by market and provider",
+  "navy": false,
+  "heroi": 26,
+  "camadas": 15
+ },
+ {
+  "id": "E1b",
+  "t_vo_atual": 101.2,
+  "t_novo_estimado": 108.67,
+  "frase": "pricing,",
+  "titulo": "They vary by market and provider",
+  "navy": false,
+  "heroi": 26,
+  "camadas": 18
+ },
+ {
+  "id": "E1c",
+  "t_vo_atual": 101.9,
+  "t_novo_estimado": 109.29,
+  "frase": "and availability vary by market and provider.",
+  "titulo": "They vary by market and provider",
+  "navy": false,
+  "heroi": 26,
+  "camadas": 22
+ },
+ {
+  "id": "E2a",
+  "t_vo_atual": 104.3,
+  "t_novo_estimado": 111.75,
+  "frase": "So it's always worth checking the contract details",
+  "titulo": "Check the contract details",
+  "navy": false,
+  "heroi": 32,
+  "camadas": 16
+ },
+ {
+  "id": "E2b",
+  "t_vo_atual": 106.6,
+  "t_novo_estimado": 114.04,
+  "frase": "in your platform before you trade.",
+  "titulo": "Check the contract details",
+  "navy": false,
+  "heroi": 36,
+  "camadas": 43
+ },
+ {
+  "id": "F1a",
+  "t_vo_atual": 109.8,
+  "t_novo_estimado": 117.21,
+  "frase": "Here's the key takeaway.",
+  "titulo": "The key takeaway",
+  "navy": true,
+  "heroi": 14,
+  "camadas": 4
+ },
+ {
+  "id": "F1b",
+  "t_vo_atual": 111.46,
+  "t_novo_estimado": 118.92,
+  "frase": "Cash and forward CFDs give you two ways to access the same market.",
+  "titulo": "Two ways to access the same market",
+  "navy": true,
+  "heroi": 41,
+  "camadas": 14
+ },
+ {
+  "id": "F2",
+  "t_vo_atual": 115.54,
+  "t_novo_estimado": 122.96,
+  "frase": "Cash contracts apply funding costs over time.",
+  "titulo": "Cash: funding costs over time",
+  "navy": true,
+  "heroi": 41,
+  "camadas": 19
+ },
+ {
+  "id": "F3",
+  "t_vo_atual": 118.56,
+  "t_novo_estimado": 125.96,
+  "frase": "Forward contracts build those costs into the price upfront.",
+  "titulo": "Forward: costs in the price upfront",
+  "navy": true,
+  "heroi": 41,
+  "camadas": 21
+ }
+]

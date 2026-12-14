@@ -1,0 +1,578 @@
+{
+ "formato": "m2-layout/1",
+ "painel": "E2a",
+ "largura": 1920,
+ "altura": 1080,
+ "unidade": "px no quadro final 1920x1080",
+ "fundo_kit": {
+  "navy": false,
+  "vidro": [
+   160,
+   79,
+   1760,
+   1001
+  ],
+  "obs": "vidro, quadrícula, moldura e transições vêm do kit do After; não importar"
+ },
+ "camadas": [
+  {
+   "tipo": "texto",
+   "nome": "título",
+   "kit": true,
+   "texto": "Check the contract details",
+   "x": 631.0,
+   "y": 183,
+   "ancora": "lm",
+   "fonte": "Manrope",
+   "peso": 300,
+   "tamanho": 53.5,
+   "cor": "#161E38",
+   "destaque": {
+    "inicio": 10,
+    "fim": 26,
+    "cor": "#2F6BFF",
+    "peso": 500,
+    "modo": "color"
+   },
+   "caixa": [
+    631.0,
+    147,
+    1289.0,
+    223
+   ],
+   "id": "L001",
+   "grupo": "título",
+   "z": 1,
+   "chamada": {
+    "fn": "title",
+    "args": [
+     "Check the ",
+     "contract details",
+     ""
+    ],
+    "kw": {
+     "y": 183,
+     "align": "c",
+     "mode": "color",
+     "x": null
+    }
+   }
+  },
+  {
+   "tipo": "cartao",
+   "nome": "plataforma · cartão",
+   "x": 500,
+   "y": 300,
+   "w": 920,
+   "h": 520,
+   "raio": 28,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#FFFFFF",
+    "para": "#F6F9FF"
+   },
+   "opacidade": 1.0,
+   "traco": {
+    "cor": "#CDD9F4",
+    "largura": 1.5,
+    "opacidade": 1.0
+   },
+   "sombra": {
+    "desfoque": 28,
+    "dy": 10,
+    "opacidade": 0.235,
+    "cor": "#081230"
+   },
+   "id": "L002",
+   "grupo": "plataforma",
+   "z": 2,
+   "chamada": {
+    "fn": "card",
+    "args": [
+     [
+      500,
+      300,
+      1420,
+      820
+     ]
+    ],
+    "kw": {
+     "r": 28,
+     "navy": false,
+     "outline": null,
+     "ow": 3,
+     "a": 255,
+     "shadow": [
+      28,
+      10,
+      60
+     ]
+    }
+   }
+  },
+  {
+   "tipo": "elipse",
+   "x": 533,
+   "y": 331,
+   "w": 14,
+   "h": 14,
+   "preenchimento": {
+    "tipo": "cor",
+    "cor": "#CED8F0"
+   },
+   "traco": null,
+   "id": "L003",
+   "grupo": "plataforma",
+   "z": 3,
+   "nome": "plataforma · elipse",
+   "chamada": {
+    "fn": "dot",
+    "args": [
+     540,
+     338,
+     7,
+     [
+      206,
+      216,
+      240
+     ],
+     null
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "elipse",
+   "x": 559,
+   "y": 331,
+   "w": 14,
+   "h": 14,
+   "preenchimento": {
+    "tipo": "cor",
+    "cor": "#CED8F0"
+   },
+   "traco": null,
+   "id": "L004",
+   "grupo": "plataforma",
+   "z": 4,
+   "nome": "plataforma · elipse",
+   "chamada": {
+    "fn": "dot",
+    "args": [
+     566,
+     338,
+     7,
+     [
+      206,
+      216,
+      240
+     ],
+     null
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "elipse",
+   "x": 585,
+   "y": 331,
+   "w": 14,
+   "h": 14,
+   "preenchimento": {
+    "tipo": "cor",
+    "cor": "#CED8F0"
+   },
+   "traco": null,
+   "id": "L005",
+   "grupo": "plataforma",
+   "z": 5,
+   "nome": "plataforma · elipse",
+   "chamada": {
+    "fn": "dot",
+    "args": [
+     592,
+     338,
+     7,
+     [
+      206,
+      216,
+      240
+     ],
+     null
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "retangulo",
+   "x": 540,
+   "y": 384,
+   "w": 840,
+   "h": 64,
+   "raio": 16,
+   "preenchimento": {
+    "tipo": "gradiente",
+    "de": "#F0F4FD",
+    "para": "#ECF1FC"
+   },
+   "opacidade": 1.0,
+   "id": "L006",
+   "grupo": "plataforma",
+   "z": 6,
+   "nome": "plataforma · retangulo",
+   "chamada": {
+    "fn": "grad",
+    "args": [
+     [
+      540,
+      384,
+      1380,
+      448
+     ],
+     [
+      240,
+      244,
+      253
+     ],
+     [
+      236,
+      241,
+      252
+     ],
+     16,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "texto",
+   "nome": "plataforma · Symbol…",
+   "texto": "Symbol…",
+   "x": 568,
+   "y": 416,
+   "ancora": "lm",
+   "fonte": "Manrope",
+   "peso": 600,
+   "tamanho": 28,
+   "cor": "#6F7D9E",
+   "caixa": [
+    568.0,
+    406.5,
+    687.0,
+    433.5
+   ],
+   "id": "L007",
+   "grupo": "plataforma",
+   "z": 7,
+   "chamada": {
+    "fn": "text",
+    "args": [
+     568,
+     416,
+     "Symbol…",
+     28,
+     [
+      111,
+      125,
+      158
+     ],
+     600,
+     "lm",
+     false
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "imagem",
+   "objeto": "icone",
+   "arquivo": "E2a_assets/icone_01.png",
+   "x": 546,
+   "y": 502,
+   "w": 93,
+   "h": 93,
+   "id": "L008",
+   "grupo": "cash cfd",
+   "z": 8,
+   "nome": "cash cfd · imagem"
+  },
+  {
+   "tipo": "texto",
+   "nome": "cash cfd · Cash CFD",
+   "texto": "Cash CFD",
+   "x": 664,
+   "y": 548,
+   "ancora": "lm",
+   "fonte": "Manrope",
+   "peso": 600,
+   "tamanho": 30,
+   "cor": "#161E38",
+   "caixa": [
+    664.0,
+    537.5,
+    801.5,
+    560.0
+   ],
+   "id": "L009",
+   "grupo": "cash cfd",
+   "z": 9,
+   "chamada": {
+    "fn": "text",
+    "args": [
+     664,
+     548,
+     "Cash CFD",
+     30,
+     [
+      22,
+      30,
+      56
+     ],
+     600,
+     "lm",
+     false
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "elipse",
+   "x": 1308,
+   "y": 520,
+   "w": 56,
+   "h": 56,
+   "preenchimento": {
+    "tipo": "cor",
+    "cor": "#D6E0F6"
+   },
+   "traco": null,
+   "id": "L010",
+   "grupo": "cash cfd · i",
+   "z": 10,
+   "nome": "cash cfd · i · elipse",
+   "chamada": {
+    "fn": "dot",
+    "args": [
+     1336,
+     548,
+     28,
+     [
+      214,
+      224,
+      246
+     ],
+     null
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "texto",
+   "nome": "cash cfd · i · i",
+   "texto": "i",
+   "x": 1336,
+   "y": 548,
+   "ancora": "mm",
+   "fonte": "Manrope",
+   "peso": 600,
+   "tamanho": 30,
+   "cor": "#54607E",
+   "caixa": [
+    1332.0,
+    538.0,
+    1340.0,
+    559.5
+   ],
+   "id": "L011",
+   "grupo": "cash cfd · i",
+   "z": 11,
+   "chamada": {
+    "fn": "text",
+    "args": [
+     1336,
+     548,
+     "i",
+     30,
+     [
+      84,
+      96,
+      126
+     ],
+     600,
+     "mm",
+     false
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "caminho",
+   "pontos": [
+    [
+     540,
+     623
+    ],
+    [
+     1380,
+     623
+    ]
+   ],
+   "fechado": false,
+   "traco": {
+    "cor": "#E0E7F6",
+    "largura": 2,
+    "opacidade": 1.0
+   },
+   "id": "L012",
+   "grupo": "cash cfd · i",
+   "z": 12,
+   "nome": "cash cfd · i · caminho",
+   "chamada": {
+    "fn": "line",
+    "args": [
+     [
+      [
+       540,
+       623
+      ],
+      [
+       1380,
+       623
+      ]
+     ],
+     [
+      224,
+      231,
+      246
+     ],
+     2,
+     255
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "imagem",
+   "objeto": "icone",
+   "arquivo": "E2a_assets/icone_02.png",
+   "x": 546,
+   "y": 652,
+   "w": 93,
+   "h": 93,
+   "id": "L013",
+   "grupo": "forward cfd",
+   "z": 13,
+   "nome": "forward cfd · imagem"
+  },
+  {
+   "tipo": "texto",
+   "nome": "forward cfd · Forward CFD",
+   "texto": "Forward CFD",
+   "x": 664,
+   "y": 698,
+   "ancora": "lm",
+   "fonte": "Manrope",
+   "peso": 600,
+   "tamanho": 30,
+   "cor": "#161E38",
+   "caixa": [
+    664.0,
+    687.5,
+    843.0,
+    710.0
+   ],
+   "id": "L014",
+   "grupo": "forward cfd",
+   "z": 14,
+   "chamada": {
+    "fn": "text",
+    "args": [
+     664,
+     698,
+     "Forward CFD",
+     30,
+     [
+      22,
+      30,
+      56
+     ],
+     600,
+     "lm",
+     false
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "elipse",
+   "x": 1308,
+   "y": 670,
+   "w": 56,
+   "h": 56,
+   "preenchimento": {
+    "tipo": "cor",
+    "cor": "#D6E0F6"
+   },
+   "traco": null,
+   "id": "L015",
+   "grupo": "forward cfd · i",
+   "z": 15,
+   "nome": "forward cfd · i · elipse",
+   "chamada": {
+    "fn": "dot",
+    "args": [
+     1336,
+     698,
+     28,
+     [
+      214,
+      224,
+      246
+     ],
+     null
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "texto",
+   "nome": "forward cfd · i · i",
+   "texto": "i",
+   "x": 1336,
+   "y": 698,
+   "ancora": "mm",
+   "fonte": "Manrope",
+   "peso": 600,
+   "tamanho": 30,
+   "cor": "#54607E",
+   "caixa": [
+    1332.0,
+    688.0,
+    1340.0,
+    709.5
+   ],
+   "id": "L016",
+   "grupo": "forward cfd · i",
+   "z": 16,
+   "chamada": {
+    "fn": "text",
+    "args": [
+     1336,
+     698,
+     "i",
+     30,
+     [
+      84,
+      96,
+      126
+     ],
+     600,
+     "mm",
+     false
+    ],
+    "kw": {}
+   }
+  }
+ ]
+}

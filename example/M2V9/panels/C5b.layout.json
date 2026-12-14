@@ -1,0 +1,127 @@
+{
+ "formato": "m2-layout/1",
+ "painel": "C5b",
+ "largura": 1920,
+ "altura": 1080,
+ "unidade": "px no quadro final 1920x1080",
+ "fundo_kit": {
+  "navy": false,
+  "vidro": [
+   160,
+   79,
+   1760,
+   1001
+  ],
+  "obs": "vidro, quadrícula, moldura e transições vêm do kit do After; não importar"
+ },
+ "camadas": [
+  {
+   "tipo": "texto",
+   "nome": "título",
+   "kit": true,
+   "texto": "Reflected in the price itself",
+   "x": 629.0,
+   "y": 183,
+   "ancora": "lm",
+   "fonte": "Manrope",
+   "peso": 300,
+   "tamanho": 53.5,
+   "cor": "#161E38",
+   "destaque": {
+    "inicio": 17,
+    "fim": 29,
+    "cor": "#2F6BFF",
+    "peso": 500,
+    "modo": "color"
+   },
+   "caixa": [
+    629.0,
+    147,
+    1291.0,
+    223
+   ],
+   "id": "L001",
+   "grupo": "título",
+   "z": 1,
+   "chamada": {
+    "fn": "title",
+    "args": [
+     "Reflected in the ",
+     "price itself",
+     ""
+    ],
+    "kw": {
+     "y": 183,
+     "align": "c",
+     "mode": "color",
+     "x": null
+    }
+   }
+  },
+  {
+   "tipo": "imagem",
+   "objeto": "etiqueta",
+   "arquivo": "C5b_assets/etiqueta_01.png",
+   "x": 599,
+   "y": 377,
+   "w": 842,
+   "h": 422,
+   "id": "L002",
+   "grupo": "preço forward",
+   "z": 2,
+   "nome": "preço forward · imagem"
+  },
+  {
+   "tipo": "texto",
+   "nome": "preço forward · Forward price",
+   "texto": "Forward price",
+   "x": 800,
+   "y": 570,
+   "ancora": "lm",
+   "fonte": "Manrope",
+   "peso": 700,
+   "tamanho": 40,
+   "cor": "#FFFFFF",
+   "caixa": [
+    800.0,
+    555.5,
+    1066.0,
+    595.0
+   ],
+   "id": "L003",
+   "grupo": "preço forward",
+   "z": 3,
+   "chamada": {
+    "fn": "text",
+    "args": [
+     800,
+     570,
+     "Forward price",
+     40,
+     [
+      255,
+      255,
+      255
+     ],
+     700,
+     "lm",
+     false
+    ],
+    "kw": {}
+   }
+  },
+  {
+   "tipo": "imagem",
+   "objeto": "cifrao",
+   "arquivo": "C5b_assets/cifrao_02.png",
+   "x": 1125,
+   "y": 484,
+   "w": 187,
+   "h": 173,
+   "id": "L004",
+   "grupo": "custo",
+   "z": 4,
+   "nome": "custo · imagem"
+  }
+ ]
+}
