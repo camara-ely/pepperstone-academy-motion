@@ -67,4 +67,4 @@ Not using After Effects? `motion/` has the same curves and timings as a JSON fil
 
 The code was written in Portuguese, so some function and layer names are too. `docs/GLOSSARY.md` translates them, and Claude handles them fine.
 
-For Pepperstone Academy work only. Please don't make this repository public: it contains brand assets and video footage.
+Made for Pepperstone Academy work. The brand assets, voice-over and footage belong to their owners and are not licensed for other uses.
